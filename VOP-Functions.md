@@ -1,0 +1,2 @@
+## VOP Conditions (Control flow)
+Conditions consist of two nodes. First a [compare](https://www.sidefx.com/docs/houdini16.5/nodes/vop/compare.html) node is used for creating the actual condition, then the resulting bool value can be used to toggle between two inputs of the [twoway switch](https://www.sidefx.com/docs/houdini/nodes/vop/twoway.html) node. 
