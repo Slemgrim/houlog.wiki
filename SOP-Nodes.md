@@ -17,3 +17,10 @@ If you wan't to change properties like `Active`, `Deforming`, `Animated` during 
 * Only if Static:
   * Is the object moving? -> Deforming or Animation
     * Is the collision mesh changing? -> Deforming (else Animated)
+
+### Calculating Mass
+
+There are two ways how the mass of an RBD Packed Object gets calculated. The `Compute Mass` checkbox inside the physical tab toggles between the two methods. 
+
+* Method 1 (Default): The volume of the object gets multiplied by the `Density` attribute. 
+* Method 2: The `Mass` attribute directly sets the mass. 
