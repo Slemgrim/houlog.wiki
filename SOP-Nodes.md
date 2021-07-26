@@ -10,3 +10,10 @@ It can also help to temporarily turn on `Create Constraints` as this will draw a
 ## RBD Packed Objects
 
 If you wan't to change properties like `Active`, `Deforming`, `Animated` during a simulation, you can do so by specifiying the changing attributes within the `Overwrite Attributes` property of the `RBD Packed Objects` node 
+
+### Steps for deciding a RBD object type:
+
+* Affected by forces or other objects? -> Active (else Static)
+* Only if Static:
+  * Is the object moving? -> Deforming or Animation
+    * Is the collision mesh changing? -> Deforming (else Animated)
