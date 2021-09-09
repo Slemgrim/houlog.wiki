@@ -14,3 +14,9 @@ This matrix can then be used to apply the transformation to other geometry.
 ```
 
 That way you can recreate the `transform pieces SOP` in VEX
+
+## Why are my constraints not showing up inside the Simulation?
+
+1. Constraints need to have the primitive attribute `constraint_name`. This name needs to match with the `Data Name` attribute of the constraint node. 
+2. The `Constraint Network` node needs to point to the correct geometry source
+3. Each constraint point needs to store the name of the piece it is connecting to withing the point attribute `name`.
