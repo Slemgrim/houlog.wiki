@@ -24,3 +24,8 @@ That way you can recreate the `transform pieces SOP` in VEX
 ## Can i make glue constraints to never break?
 
 This can be achieved by setting the strength attribute to `-1`
+
+
+## How do i get unique names for every instance after copying a prepared and packed RBD mesh multiple times?
+
+The `RBD Unpack` SOP has a setting `Enforce Unique Name Attribute per Instance` which does exactly this.
