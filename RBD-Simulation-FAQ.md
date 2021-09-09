@@ -20,3 +20,7 @@ That way you can recreate the `transform pieces SOP` in VEX
 1. Constraints need to have the primitive attribute `constraint_name`. This name needs to match with the `Data Name` attribute of the constraint node. 
 2. The `Constraint Network` node needs to point to the correct geometry source
 3. Each constraint point needs to store the name of the piece it is connecting to withing the point attribute `name`.
+
+## Can i make glue constraints to never break?
+
+This can be achieved by setting the strength attribute to `-1`
