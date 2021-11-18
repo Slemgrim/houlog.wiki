@@ -18,3 +18,7 @@ This can have multiple reasons:
 
 * Points need an **orient** attribute before they are going into the simulation. `Copy to points SOP` will respect the orientation
 * Make sure to have a consistent attribute when instancing objects to points. For example **id** or **name**
+
+## Multi Threading
+
+Use `POP Force` over `Gravity` because `POP Force` is multi-threaded. (Needs Confirmation)
