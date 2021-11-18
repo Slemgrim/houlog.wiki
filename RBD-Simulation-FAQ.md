@@ -29,3 +29,8 @@ This can be achieved by setting the strength attribute to `-1`
 ## How do i get unique names for every instance after copying a prepared and packed RBD mesh multiple times?
 
 The `RBD Unpack` SOP has a setting `Enforce Unique Name Attribute per Instance` which does exactly this.
+
+## Helpful Bullet attributes
+
+* `s@collisiongroup`: Adds objects in the same collision group
+* `s@collisionignore`: Ignores collisions within a group of objects (use @collisiongroup)
