@@ -16,7 +16,7 @@ Its benefit over the normal **pcfind** function is that it takes in the points r
 Houdini recognizes all internal attributes like @v, @Cd, @P, @orient, @N, etc. Whenever you work with custom attribute names, you should add the datatype in front of it: i@custom_int, v@custom_vec
 
 ## Find line intersection. (Stolen from Oliver)
-´´´
+```
 // Get Lines
 vector A = point(0, "P", 0);
 vector B = point(0, "P", 1);
@@ -37,4 +37,4 @@ float val2 = dot(vecx, vecx);
 vector pos = A + (val1 / val2) * AB;
 
 addpoint(0, pos);
-´´´
+```
